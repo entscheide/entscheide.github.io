@@ -1,0 +1,104 @@
+:root{--bg:#f7f6f3;--fg:#1d1d1b;--mut:#6b6a66;--line:#dedbd3;--acc:#2f5fa8;--box:#fff;--warn:#8a5a00;--hier:rgba(47,95,168,.14)}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b1a;--fg:#ecebe7;--mut:#a3a19b;--line:#3a3936;--acc:#8fb0ea;--box:#232322;--warn:#e0b45c;--hier:rgba(143,176,234,.18)}}
+*{box-sizing:border-box}
+html{scroll-padding-top:64px}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--fg)}
+a{color:var(--acc)}
+.mut{color:var(--mut)} .klein{font-size:.85em}
+#kopf{position:sticky;top:0;z-index:5;display:flex;gap:.8em;align-items:center;padding:8px 14px;background:var(--bg);border-bottom:1px solid var(--line)}
+#kopf .marke{font-weight:700;text-decoration:none;color:var(--fg);font-size:1.1em}
+#suche{flex:1;max-width:760px}
+#q{width:100%;padding:8px 12px;font:inherit;border:1px solid var(--line);border-radius:8px;background:var(--box);color:var(--fg)}
+#leiste-knopf{font:inherit;font-size:1.2em;background:none;border:1px solid var(--line);border-radius:6px;color:var(--fg);padding:2px 9px;cursor:pointer}
+#rahmen{display:flex;align-items:flex-start}
+#leiste{flex:0 0 16rem;position:sticky;top:53px;height:calc(100vh - 53px);overflow:auto;padding:12px 10px 30px;border-right:1px solid var(--line)}
+#leiste h2{font-size:.9em;margin:1.2em 8px .4em;text-transform:uppercase;letter-spacing:.04em}
+#leiste ul{list-style:none;margin:0;padding:0}
+#leiste a{display:block;padding:5px 8px;border-radius:6px;text-decoration:none;color:var(--fg)}
+#leiste a:hover{background:var(--hier)} #leiste a.hier{background:var(--hier);font-weight:600}
+#leiste a .n{float:right;color:var(--mut);font-size:.85em}
+#leiste a.neu{font-weight:600}
+body.zu #leiste{display:none}
+#haupt{flex:1;min-width:0;padding:14px 22px 40px}
+.hinweis{color:var(--warn);font-size:.9em;margin:.2em 0 1em}
+h2.woche{margin:1.4em 0 .6em;font-size:1.2em;scroll-margin-top:64px}
+h2.woche .mut{font-weight:400;font-size:.85em}
+.gitter{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:12px;align-items:start}
+details.kachel{background:var(--box);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+details.kachel>summary{cursor:pointer;list-style:none}
+details.kachel>summary::-webkit-details-marker{display:none}
+details.kachel[open]{grid-column:1/-1}
+.kachel .kurz{display:block;color:var(--fg);margin-top:3px}
+.marke-s{display:inline-block;font-size:.75em;padding:0 6px;border-radius:4px;border:1px solid var(--line);color:var(--mut);margin-left:4px;vertical-align:1px}
+.marke-s.bge{border-color:var(--acc);color:var(--acc)}
+.marke-s.oger{border-color:#6b3fa0;color:#6b3fa0}
+.marke-s.hger{border-color:#a0522d;color:#a0522d}
+.marke-s.zf{border-color:var(--warn);color:var(--warn)}
+.inhalt h4{margin:.9em 0 .2em}
+.inhalt p{margin:.2em 0 .5em}
+.inhalt .warn,.warn{color:var(--warn);font-size:.85em}
+.links a{margin-right:.8em}
+.mehr-oben{margin:.4em 0 1em}
+button.knopf{font:inherit;padding:5px 12px;border:1px solid var(--line);border-radius:6px;background:var(--box);color:var(--fg);cursor:pointer}
+#waechter{height:1px}
+#treffer{background:var(--box);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:1.2em}
+#treffer ol{padding-left:1.4em;margin:.4em 0} #treffer li{margin:.3em 0}
+#fuss{padding:14px 22px;border-top:1px solid var(--line);font-size:.9em}
+/* Entscheidseiten und Über-Seite */
+/* Entscheidseiten einspaltig über die ganze Breite (Wunsch MJ 19.12.2026: mehrere Spalten unübersichtlich) */
+body.entscheid main,body.text main{padding:20px 28px 60px;font:17px/1.6 Georgia,"Source Serif 4",serif}
+body.text main{columns:30em;column-gap:2.4em}
+body.text main h2{break-after:avoid}
+body.entscheid h1{font-family:system-ui,sans-serif;margin:.2em 0}
+body.entscheid h2,body.entscheid h3,body.entscheid h4{font-family:system-ui,sans-serif}
+body.entscheid section[id]{scroll-margin-top:12px}
+body.entscheid section[id]:target{background:var(--hier);border-radius:6px;padding:2px 8px;margin:0 -8px}
+.zf{background:var(--box);border:1px solid var(--line);border-radius:10px;padding:4px 16px 8px;margin:1em 0}
+.quelle{margin-top:3em;font-size:.85em;color:var(--mut);font-family:system-ui,sans-serif}
+@media (max-width:800px){#leiste{position:fixed;left:0;top:53px;z-index:4;background:var(--bg);width:80vw;box-shadow:0 0 20px rgba(0,0,0,.2)}
+  body:not(.auf) #leiste{display:none} #haupt{padding:10px 12px} .nebenlink{display:none}}
+/* Gerichte (Kopfzeile), Rechtsgebiete, Gruppen */
+#gerichte{display:flex;gap:4px;flex-wrap:wrap}
+#gerichte a{padding:4px 9px;border-radius:6px;text-decoration:none;color:var(--fg);font-size:.92em;white-space:nowrap}
+#gerichte a.hier{background:var(--hier);font-weight:600}
+.marke-s.ab-öffR{border-color:#2f7d5b;color:#2f7d5b}
+.marke-s.ab-PrivatR{border-color:#2f5fa8;color:#2f5fa8}
+.marke-s.ab-StrafR{border-color:#a8402f;color:#a8402f}
+.marke-s.ab-SozV{border-color:#7a4fa8;color:#7a4fa8}
+@media (prefers-color-scheme:dark){.marke-s.ab-öffR{border-color:#6fc39b;color:#6fc39b}.marke-s.ab-PrivatR{border-color:#8fb0ea;color:#8fb0ea}
+  .marke-s.ab-StrafR{border-color:#ea9a8f;color:#ea9a8f}.marke-s.ab-SozV{border-color:#c3a3ea;color:#c3a3ea}}
+h3.gruppe{margin:1.2em 0 .5em;font-size:1.02em}
+h3.gruppe .marke-s{margin:0 4px 0 0}
+@media (max-width:800px){#gerichte{display:none}}
+/* Schieber «alle BGer / nur BGE», Auf- und Zuklappen (19.12.2026) */
+#werkzeug{display:flex;flex-wrap:wrap;gap:.6em 1.6em;align-items:center;margin:0 0 .8em}
+.schalter{display:inline-flex;align-items:center;gap:.55em;cursor:pointer;user-select:none;position:relative}
+.schalter[hidden]{display:none}
+.schalter input{position:absolute;opacity:0;width:1px;height:1px}
+.schalter .spur{width:40px;height:22px;border-radius:11px;background:var(--line);position:relative;transition:background .15s;flex:none}
+.schalter .spur::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--box);box-shadow:0 1px 2px rgba(0,0,0,.35);transition:left .15s}
+.schalter input:checked+.spur{background:var(--acc)}
+.schalter input:checked+.spur::after{left:21px}
+.schalter input:focus-visible+.spur{outline:2px solid var(--acc);outline-offset:2px}
+.schalter:has(input:checked) .l,.schalter:not(:has(input:checked)) .r{color:var(--mut)}
+.schalter:has(input:checked) .r,.schalter:not(:has(input:checked)) .l{font-weight:600}
+.klappknoepfe{display:inline-flex;gap:.5em}
+button.klapp{all:unset;cursor:pointer}
+button.klapp::before{content:"▾";display:inline-block;width:1.1em;color:var(--mut);transition:transform .15s}
+button.klapp:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:4px}
+section.zu>:is(h2,h3)>button.klapp::before{transform:rotate(-90deg)}
+section.zu>:not(h2,h3){display:none}
+section.gruppe-block.zu>h3{margin:.4em 0}
+#leiste a.leer{opacity:.45}
+.mehr-oben .beschreibung{display:block;max-width:none;color:var(--mut)}
+
+/* Weiterzug ans Bundesgericht (Obergericht ZH): unübersehbar, Farbe nach Ausgang (Regel MJ 09.12.2026) */
+.wz { padding: .4em .6em; border-radius: 4px; border-left: 5px solid; }
+.wz-rot { background: #fde8ea; border-color: #b00020; }
+.wz-gelb { background: #fff4e0; border-color: #b35c00; }
+.wz-blau { background: #e8edf6; border-color: #23395d; }
+.marke-s.wz-rot { background: #b00020; color: #fff; }
+.marke-s.wz-gelb { background: #b35c00; color: #fff; }
+.marke-s.wz-blau { background: #23395d; color: #fff; }
+.wz { color: #1a1a1a; }
+.wz a { color: #0b3d91; }

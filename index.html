@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Bundesgericht – Urteile und Leitentscheide, Wochenübersicht mit Zusammenfassungen</title>
+<meta name="description" content="Urteile und Leitentscheide des Schweizerischen Bundesgerichts, nach Kalenderwochen geordnet, mit Kurzzusammenfassungen.">
+<link rel="stylesheet" href="stil.css?v=3287359552">
+</head>
+<body data-bereich="bund">
+<header id="kopf">
+  <button id="leiste-knopf" type="button" aria-controls="leiste" aria-label="Wochenliste ein- oder ausblenden">☰</button>
+  <a class="marke" href="./">Entscheide</a>
+  <nav id="gerichte" aria-label="Gerichte"><a href="index.html" class="hier">Bundesgericht</a> <a href="egmr.html">EGMR (Schweiz)</a></nav>
+  <form id="suche" role="search">
+    <input id="q" type="search" autocomplete="off" aria-label="Suche"
+           placeholder="Nummer (BGE 152 III 123 E. 3 · 4A_123/2026) oder Stichwörter">
+  </form>
+  <a class="nebenlink" href="ueber.html">Über</a>
+</header>
+<div id="rahmen">
+  <nav id="leiste" aria-label="Kalenderwochen">
+    <a href="#neu" data-w="neu" class="neu">Letzte Woche <span class="mut">(nach Abteilung)</span></a>
+    <a href="#alle" data-w="alle" class="neu">Alle Entscheide <span class="mut">(fortlaufend)</span></a>
+    <h2>Leitentscheide</h2>
+    <ul id="baende"></ul>
+    <h2>Wochen <span class="mut">(Entscheiddatum)</span></h2>
+    <ul id="wochen"></ul>
+  </nav>
+  <main id="haupt">
+    <p class="hinweis"><b>Im Aufbau.</b> Die Zusammenfassungen und Übersetzungen sind ein Pilotprojekt und nicht zitierfähig. Massgebend ist ausschliesslich der Originaltext, abrufbar bei den publizierenden Gerichten.</p>
+    <div id="werkzeug">
+      <label class="schalter" id="bge-schalter" title="Nur Entscheide zeigen, die als Leitentscheid (BGE) publiziert sind">
+        <span class="l">Alle BGer-Entscheide</span>
+        <input type="checkbox" id="nur-bge" role="switch">
+        <span class="spur" aria-hidden="true"></span>
+        <span class="r">Nur Leitentscheide (BGE)</span>
+      </label>
+      <span class="klappknoepfe">
+        <button type="button" class="knopf" id="alle-auf">Alles aufklappen</button>
+        <button type="button" class="knopf" id="alle-zu">Alles zuklappen</button>
+      </span>
+    </div>
+    <section id="treffer" hidden aria-live="polite"></section>
+    <div id="liste"></div>
+    <div id="waechter" aria-hidden="true"></div>
+    <p id="ende" class="mut" hidden>Ende der Liste.</p>
+  </main>
+</div>
+<footer id="fuss">
+  <span id="stand" class="mut"></span>
+  · Quelle: die publizierenden Gerichte; jede Entscheidseite verlinkt das Original
+  · <a href="ueber.html">Über diese Seite</a> · <a href="ueber.html#impressum">Impressum</a> · <a href="ueber.html#datenschutz">Datenschutz</a>
+</footer>
+<script src="app.js?v=8e7f2bcd86"></script>
+</body>
+</html>
