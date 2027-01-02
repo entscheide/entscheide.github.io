@@ -1,0 +1,37 @@
+# Suchmaschinen und KI-Suchsysteme (mit Quellenverweis) sind willkommen.
+# Reines KI-Modelltraining und Massen-Scraping sind untersagt.
+
+User-agent: *
+Allow: /
+
+# --- Erlaubt: KI-Live-Suche & Empfehlungen (mit Link zur Quelle) ---
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: YouBot
+Allow: /
+
+# --- Gesperrt: Reines KI-Training & aggressive Massen-Scraper ---
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: Meta-ExternalFetcher
+User-agent: cohere-ai
+User-agent: Amazonbot
+User-agent: Diffbot
+User-agent: Omgilibot
+User-agent: Timpibot
+User-agent: ImagesiftBot
+User-agent: PetalBot
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+Disallow: /
